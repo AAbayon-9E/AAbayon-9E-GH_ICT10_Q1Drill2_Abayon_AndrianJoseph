@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <title>Drill2</title>
+
+<style>
+    body{
+        background-image: url(https://t4.ftcdn.net/jpg/15/10/35/65/360_F_1510356581_Gojis9CpNJ8VyackCvpYasKL6w8UuKTP.jpg);
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+    
+    h1{
+        background-color: #FEFEFE;
+        margin: 15px;
+        padding: 5px;
+    }
+
+    input, button{
+        padding: 4px;
+        border-radius: 3px;
+    }
+
+    #profile{
+        background-image: url(https://png.pngtree.com/thumb_back/fh260/back_our/20190621/ourmid/pngtree-autumn-oil-painting-class-enrollment-hand-painted-simple-purple-banner-image_175998.jpg);
+        background-position: center;
+        margin: 40px;
+        padding: 20px;
+        border-radius: 30px;
+    }
+</style>
+</head>
+<body>
+<center>
+    <h1>☁️String Showcase: Student Profile☁️</h1>
+    <form>
+        <label for="student_name">Name:</label>
+        <br>
+        <input 
+        type="text" 
+        id="student_name" 
+        placeholder="Full name">
+        <br><br>
+        <label for="Age">Age:</label>
+        <br>
+        <input 
+        type="text" 
+        id="Age" 
+        placeholder="Age">
+        <br><br>
+         <label for="School">School:</label>
+         <br>
+        <input 
+        type="text" 
+        id="School">
+        <br><br>
+        <input type="button" value="generate message"
+        py-click="generating_data"><br>
+
+    </form>
+        <br><br>
+    <div id="profile"> </div>
+</center>
+      <py-script src="main.py"></py-script>
+</body>
+</html>
